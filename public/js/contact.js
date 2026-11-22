@@ -1,5 +1,7 @@
 // Lead form on /services → POST /api/lead. No frameworks; inline status.
 // This module must only be included on pages that contain #lead-form.
+import { buildLeadEvent } from "./lead-event.js";
+
 (() => {
   const form = /** @type {HTMLFormElement} */ (document.getElementById("lead-form"));
   const statusEl = /** @type {HTMLElement} */ (document.getElementById("form-status"));
@@ -54,6 +56,10 @@
         for (const el of form.querySelectorAll("input, select, textarea, button")) {
           el.disabled = true;
         }
+        // GA4: generate_lead, picked up by the GTM GA4 Event tag.
+        (window.dataLayer = window.dataLayer || []).push(
+          buildLeadEvent(payload.service, payload.package),
+        );
       } else if (res.status === 429) {
         setStatus("Too many requests from your network — try again tomorrow.", true);
       } else {
