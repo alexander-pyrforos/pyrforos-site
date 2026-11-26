@@ -281,6 +281,14 @@
 
   /* ---- demo agent (recorded run) ---- */
   .section-note { color: var(--muted); font-size: .88rem; margin: -6px 0 16px; }
+
+  .trust-strip {
+    display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 0 0 16px;
+    padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--accent-soft, rgba(201,162,39,.06)); font-size: .84rem;
+  }
+  .trust-strip span { color: var(--fg); }
+  .feed-sample td { vertical-align: top; font-size: .82rem; }
   .demo-frame {
     background: var(--card); border: 1px solid var(--line); border-radius: 12px;
     box-shadow: 0 1px 0 var(--line-strong) inset, 0 12px 32px -18px #00000066;

@@ -1,8 +1,8 @@
-// Hash-based tabs on /services: #lead-feed | #ai-structuring.
+// Hash-based tabs on /services: #lead-feed | #ai-structuring | #ga-audit.
 // Deep-linkable from index cards; default is lead-feed.
 // Progressive enhancement: without JS every section stays visible —
 // hiding happens only in this script's apply() call.
-const TABS = new Set(["lead-feed", "ai-structuring"]);
+const TABS = new Set(["lead-feed", "ai-structuring", "ga-audit"]);
 const DEFAULT_TAB = "lead-feed";
 
 function activeTab() {

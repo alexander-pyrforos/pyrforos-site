@@ -55,14 +55,39 @@ gtag('consent','default',{analytics_storage:_pyC,ad_storage:'denied',ad_user_dat
     </p>
   </header>
 
-  <nav class="svc-tabs" aria-label="Services">
-    <a href="#lead-feed" data-tab="lead-feed">Lead feed</a>
-    <a href="#ai-structuring" data-tab="ai-structuring">AI data structuring</a>
-  </nav>
+    <nav class="svc-tabs" aria-label="Services">
+      <a href="#lead-feed" data-tab="lead-feed">Recovery lead feed</a>
+      <a href="#ai-structuring" data-tab="ai-structuring">Inbox → clean records</a>
+      <a href="#ga-audit" data-tab="ga-audit">Analytics audit</a>
+    </nav>
+
+    <section id="ga-audit" data-group="ga-audit">
+      <h2>Analytics audit — the low-risk start</h2>
+      <p class="section-note">One week, flat price, no lock-in.</p>
+      <p>
+        Before buying any feed or pipeline, know what your site is doing.
+        In one week I audit your GA4 and Google Search Console — event
+        hygiene, indexing problems, conversion tracking — and hand you a
+        written, prioritized action list you can execute with any team.
+      </p>
+      <ul>
+        <li>GA4 event hygiene: what fires, what duplicates, what is missing</li>
+        <li>GSC indexing and coverage issues, with concrete fixes</li>
+        <li>Conversion tracking verified against your real funnel</li>
+        <li>Written action list, prioritized — yours to keep</li>
+      </ul>
+      <p class="section-note">EUR 400–700 flat, priced by site size. Ask via the form below.</p>
+    </section>
 
   <section id="lead-feed" data-group="lead-feed">
     <h2>Lead feed</h2>
     <p class="section-note">A weekly CSV for sales and reputation-management teams.</p>
+    <div class="trust-strip">
+      <span>✓ run daily against my own trading business</span>
+      <span>✓ public sources only, GDPR-clean</span>
+      <span>✓ self-hosted, EU</span>
+      <span>✓ first sample free in 48 h or you walk away</span>
+    </div>
     <ul>
       <li>Business name, category, current public rating and total review count</li>
       <li>The fresh 1–2 star review: date, text excerpt, direct link to that exact review</li>
@@ -81,6 +106,16 @@ gtag('consent','default',{analytics_storage:_pyC,ad_storage:'denied',ad_user_dat
       fields get lost and deals get slower. I build pipelines that read that
       text and write clean, validated records straight into your systems —
       classification, extraction and enrichment at pipeline scale.
+    </p>
+    <div class="trust-strip">
+      <span>✓ built for my own ERP — in production since 2025</span>
+      <span>✓ accuracy measured on your data before launch</span>
+      <span>✓ on-prem or EU cloud only</span>
+    </div>
+    <p>
+      Pricing is project-based: typical engagement starts at
+      <b>EUR 500 setup + EUR 150–400/month</b> for a standing pipeline,
+      scoped after seeing an anonymized sample of your messages.
     </p>
     <ul>
       <li>Fields decided with you — exactly what your downstream systems need</li>
@@ -122,26 +157,34 @@ gtag('consent','default',{analytics_storage:_pyC,ad_storage:'denied',ad_user_dat
   </section>
 
   <section id="example-row" data-group="lead-feed">
-    <h2>Example row — lead feed</h2>
-    <p class="section-note">Schematic example; data fields, not a quote.</p>
-    <dl class="row-demo">
-      <div class="rd-item">
-        <dt>Business</dt>
-        <dd>Restaurant Name — Dining — 3.6★ (412 reviews)</dd>
-      </div>
-      <div class="rd-item">
-        <dt>Fresh review</dt>
-        <dd>2★ on 2026-11-12 — “Waited 50 minutes and the food was cold.” <span class="rd-link">direct review link</span></dd>
-      </div>
-      <div class="rd-item">
-        <dt>Contacts</dt>
-        <dd>+61 xxx xxx xxx — restaurantname.com.au — reservations@restaurantname.com.au</dd>
-      </div>
-      <div class="rd-item">
-        <dt>Owner</dt>
-        <dd>owner name, where public</dd>
-      </div>
-    </dl>
+    <h2>What lands in your inbox — 3 of 50 rows</h2>
+    <p class="section-note">Anonymized sample from a real batch format.</p>
+    <table class="compare feed-sample">
+      <thead>
+        <tr><th>Business</th><th>Rating</th><th>Fresh review</th><th>Contact</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dental clinic · Prague 5</td>
+          <td>3.8★ (214)</td>
+          <td>1★ this week — “waited 3 weeks, no callback” <span class="mono">→ link</span></td>
+          <td>phone · website · 2 public emails</td>
+        </tr>
+        <tr>
+          <td>Autoservis · Brno</td>
+          <td>4.2★ (89)</td>
+          <td>2★ this week — “overcharged on brakes” <span class="mono">→ link</span></td>
+          <td>phone · website · owner name public</td>
+        </tr>
+        <tr>
+          <td>Restaurant · Plzeň</td>
+          <td>3.6★ (412)</td>
+          <td>2★ this week — “50 min wait, cold food” <span class="mono">→ link</span></td>
+          <td>phone · website · reservations email</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="compare-notes">The full sample (50 rows, your niche + city) is free — the form below.</p>
   </section>
 
   <section id="packages" data-group="lead-feed">
@@ -218,6 +261,15 @@ gtag('consent','default',{analytics_storage:_pyC,ad_storage:'denied',ad_user_dat
       <li>A free 50-lead sample arrives within 48 hours, as CSV (UTF-8 — opens in Excel and Sheets).</li>
       <li>The weekly feed lands in your inbox. Cancel anytime.</li>
     </ul>
+    <p>
+      Positioning, in one line: <b>agency-grade feeds at software prices</b> —
+      the same recovery-lead logic reputation agencies resell, run directly
+      by the engineer who builds and operates the pipeline.
+    </p>
+    <p lang="cs" class="section-note">
+      Kdo preferuje češtinu: klidně pište česky — jsem v Praze na
+      místě, servis i komunikace česky.
+    </p>
   </section>
 
   <section id="compliance">
@@ -246,8 +298,9 @@ gtag('consent','default',{analytics_storage:_pyC,ad_storage:'denied',ad_user_dat
       <div class="f-row">
         <label for="f-service">Service</label>
         <select id="f-service" name="service">
-          <option value="lead-feed">Weekly lead feed</option>
-          <option value="ai-structuring">AI data structuring</option>
+          <option value="lead-feed">Recovery lead feed</option>
+          <option value="ai-structuring">Inbox → clean records</option>
+          <option value="ga-audit">Analytics audit</option>
         </select>
       </div>
       <div class="f-row" id="f-package-row">

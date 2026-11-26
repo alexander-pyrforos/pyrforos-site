@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The One-Week GA4/GSC Audit — What Your Site Is Actually Doing</title>
+<meta name="description" content="A one-week analytics audit for small businesses: GA4 event hygiene, Google Search Console indexing, conversion tracking — with a written, prioritized action list you keep.">
+<meta property="og:title" content="The One-Week GA4/GSC Audit">
+<meta property="og:description" content="What a small-business analytics audit checks in GA4 and Search Console in one week — and why the action list is yours to keep.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pyrforos.xyz/ga4-gsc-audit">
+<meta property="og:image" content="https://pyrforos.xyz/og-image.png">
+<meta property="og:site_name" content="pyrforos.xyz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The One-Week GA4/GSC Audit">
+<meta name="twitter:description" content="What a small-business analytics audit checks in GA4 and Search Console in one week.">
+<meta name="twitter:image" content="https://pyrforos.xyz/og-image.png">
+<link rel="canonical" href="https://pyrforos.xyz/ga4-gsc-audit">
+<script type="application/ld+json">
+[{"@context":"https://schema.org","@type":"Article","headline":"The One-Week GA4/GSC Audit — What Your Site Is Actually Doing","author":{"@type":"Person","name":"Alexander Pyrforos","url":"https://pyrforos.xyz","sameAs":["https://github.com/alexander-pyrforos","https://www.linkedin.com/in/alexander-porokhnia-4378343a2/"]},"datePublished":"2026-11-26","dateModified":"2026-11-26","mainEntityOfPage":"https://pyrforos.xyz/ga4-gsc-audit"},{"@context":"https://schema.org","@type":"HowTo","name":"How the one-week analytics audit runs","description":"Five steps of a GA4/GSC audit for a small business website.","step":[{"@type":"HowToStep","name":"Access","text":"You grant read-only access to GA4 and Search Console — no need to share anything else."},{"@type":"HowToStep","name":"Event hygiene","text":"Every GA4 event is checked: what fires, what duplicates, what blocks conversion counting."},{"@type":"HowToStep","name":"Indexing","text":"Search Console coverage issues, sitemap health and canonical problems are listed with concrete fixes."},{"@type":"HowToStep","name":"Conversions","text":"The purchase/lead conversion path is verified against your real funnel and reported traffic."},{"@type":"HowToStep","name":"Report","text":"You receive a written, prioritized action list within one week — yours to execute with any team."}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why audit analytics at all?","acceptedAnswer":{"@type":"Answer","text":"Because every later decision — ad budgets, SEO work, a pricing page — is only as good as the numbers underneath. Audits routinely find double-counted conversions, missing key events and indexing gaps that quietly hide months of work."}},{"@type":"Question","name":"What do I need to provide?","acceptedAnswer":{"@type":"Answer","text":"Read-only access to GA4 and Google Search Console, plus a short call where you say what a conversion means for you (a sale, an inquiry, a booking). Nothing else — no code access, no agency contracts involved."}},{"@type":"Question","name":"Why one week?","acceptedAnswer":{"@type":"Answer","text":"The check itself is mechanical once access exists: event taxonomy, property settings, indexing states, conversion definitions. One focused engineer week covers most small sites; larger sites are scoped separately."}},{"@type":"Question","name":"What do I get?","acceptedAnswer":{"@type":"Answer","text":"A written, prioritized action list: what is broken, why it matters, how to fix it — grouped by effort and impact. You keep it and can execute it with any team. If you want, I can also fix the top items."}},{"@type":"Question","name":"Why independent, not an agency?","acceptedAnswer":{"@type":"Answer","text":"An independent auditor has no incentive to inflate the reported numbers. Independent GA4/GSC measurements have exposed multi-fold gaps between contractor-reported SEO results and reality."}},{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"EUR 400–700 flat, priced by site size, VAT excluded. If nothing is worth fixing, the audit fee is the cheapest possible insurance against acting on wrong numbers."}}]}]
+</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.85em' font-size='88' fill='%23c9a227'>⌚</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+var _pyC='denied';try{_pyC=localStorage.getItem('py-consent')==='granted'?'granted':'denied';}catch(e){}
+gtag('consent','default',{analytics_storage:_pyC,ad_storage:'denied',ad_user_data:_pyC,ad_personalization:'denied',functionality_storage:'denied',security_storage:'granted',wait_for_update:500});
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-57C4ZKQW');</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="who">
+    <button id="theme-toggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="/">home</a>
+      <a href="/services">services</a>
+      <a href="/guides" aria-current="page">guides</a>
+      <a href="/#contact">contact</a>
+    </nav>
+    <p class="eyebrow">data &amp; automation engineer · prague · 2026-11-26</p>
+    <h1>The one-week <em>GA4/GSC audit</em></h1>
+    <p class="lede">
+      Every business decision you make on website data — ad budgets, SEO
+      work, a new pricing page — is only as good as the analytics underneath.
+      This guide explains what a focused one-week audit of <b>GA4</b> and
+      <b>Google Search Console</b> checks, and why it belongs before any
+      bigger service purchase.
+    </p>
+  </header>
+
+  <section>
+    <h2>What audits routinely find</h2>
+    <ul>
+      <li>Conversions double- or triple-counted — because two tags fire the same event</li>
+      <li>The one event that decides budgets (a sale, a lead) silently broken by a redesign</li>
+      <li>Months of work hidden from Google: indexing gaps, canonical mistakes, stale sitemaps</li>
+      <li>Dashboards nobody trusts, so nobody acts on them</li>
+    </ul>
+    <p>
+      These are not exotic issues — they are the default state of a small
+      site that grew. The audit does not guess: every finding is backed by a
+      query you can re-run.
+    </p>
+  </section>
+
+  <section>
+    <h2>What is checked</h2>
+    <table class="compare feed-sample">
+      <thead>
+        <tr><th>Area</th><th>Checks</th><th>You get</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>GA4 events</td>
+          <td>event taxonomy, duplicates, missing parameters</td>
+          <td>clean list: keep / fix / delete</td>
+        </tr>
+        <tr>
+          <td>GA4 conversions</td>
+          <td>key events vs your actual funnel</td>
+          <td>verified conversion definitions</td>
+        </tr>
+        <tr>
+          <td>Search Console</td>
+          <td>coverage, canonicals, sitemap health</td>
+          <td>indexed/hidden page balance</td>
+        </tr>
+        <tr>
+          <td>Reporting</td>
+          <td>can decisions be made from current numbers</td>
+          <td>written prioritized action list</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>How the week runs</h2>
+    <ul>
+      <li><b>Day 1</b> — you grant read-only access to GA4 and GSC; a 15-minute call fixes what a conversion is for you.</li>
+      <li><b>Days 2–4</b> — the checks: events, settings, indexing, funnel.</li>
+      <li><b>Day 5</b> — written report: what is broken, why it matters, how to fix, ordered by impact and effort. Yours to keep — no lock-in.</li>
+    </ul>
+    <p class="section-note">EUR 400–700 flat by site size, + VAT. If I can also fix the top items afterwards, that is a separate scoped decision.</p>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <details open><summary>Why audit before buying other services?</summary>
+      <p>Because everything after — a lead feed, a data pipeline, an ad campaign — is measured by analytics you would otherwise take on faith. The audit makes later work measurable.</p>
+    </details>
+    <details><summary>Why independent, not an agency?</summary>
+      <p>An auditor with no retainer to renew has no reason to inflate reported performance. Independent GA4/GSC measurements have exposed multi-fold gaps between contractor-reported SEO results and reality.</p>
+    </details>
+    <details><summary>What access do you need?</summary>
+      <p>Read-only GA4 and Search Console, nothing else. No code access, no tag-manager admin: findings stay read-only unless you separately ask for fixes.</p>
+    </details>
+    <details><summary>What if the audit finds nothing?</summary>
+      <p>Then you know your numbers are sound — which is also worth knowing before spending on campaigns. Nothing is worth fixing is a result, and the report documents why.</p>
+    </details>
+  </section>
+
+  <section id="contact">
+    <h2>Book the audit week</h2>
+    <p class="section-note">The form on /services, service "Analytics audit" — that's the whole booking process.</p>
+    <div class="cta">
+      <a class="btn" href="/services#ga-audit">Book the audit</a>
+      <a class="btn ghost" href="/services">See services</a>
+      <a class="btn ghost" href="/guides">More guides</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Alexander Pyrforos · last updated 2026-11-26</span>
+    <span class="mono">pyrforos.xyz</span>
+  </footer>
+
+</div>
+<script type="module" src="/js/theme.js"></script>
+<script type="module" src="/js/consent.js"></script>
+</body>
+</html>
